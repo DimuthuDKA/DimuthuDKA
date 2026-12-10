@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @DimuthuDKA
-- I’m interested in Robotics. 
+- I’m interested in AI and Robotics. 
 - I did a postdoc at University of Illinois Chicago.
 - I hold PhD-Computer Science, MS-Electronics & Automation, MS-Renewable Energy, BS-Mechanical Eng. 
 
